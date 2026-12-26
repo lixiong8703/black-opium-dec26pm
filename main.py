@@ -29,6 +29,8 @@ REQUIRED_PHRASES = (
     "Macerate 14 days",
     "cure",
     "patch-test",
+    "24 hours",
+    "flammable",
 )
 
 
