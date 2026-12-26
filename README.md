@@ -1,10 +1,10 @@
 # Kitchen Perfumery: An Inspired-by Black Opium Recipe
 
-![competition](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-black-b10415b4.svg)
-![rank](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-black-b10415b4/lixiong8703/black-opium-dec26pm/rank.svg)
-![reward](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-black-b10415b4/lixiong8703/black-opium-dec26pm/reward.svg)
+[![competition](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-black-b10415b4.svg)](https://make.fun/bounty/u-goldbars-kitchen-perfumery-an-inspired-by-black-b10415b4)
+[![rank](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-black-b10415b4/lixiong8703/black-opium-dec26pm/rank.svg)](https://make.fun/bounty/u-goldbars-kitchen-perfumery-an-inspired-by-black-b10415b4)
+[![reward](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-black-b10415b4/lixiong8703/black-opium-dec26pm/reward.svg)](https://make.fun/bounty/u-goldbars-kitchen-perfumery-an-inspired-by-black-b10415b4)
 
-Competition: https://make.fun/c/u-goldbars-kitchen-perfumery-an-inspired-by-black-b10415b4
+Competition: https://make.fun/bounty/u-goldbars-kitchen-perfumery-an-inspired-by-black-b10415b4
 
 ## The recipe
 
